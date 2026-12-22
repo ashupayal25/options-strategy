@@ -1,0 +1,13 @@
+SIGNAL REPORT (no orders are placed)  |  run 2026-12-22 17:17  |  report date 2026-12-22  |  data: Yahoo ^NSEI, ^INDIAVIX
+
+Last completed close: 2026-12-21  Nifty 25,562.6  |  regime NO TRADE (previous day BULLISH)
+  ADX 30.2  RSI 52.9  VIX 13.6 (50-day avg 15.5)  SMA50 24,563  SMA200 24,013
+Live bar today (2026-12-22): Nifty 25,465.2  |  regime now NO TRADE  RSI 50.5   (provisional until the 3:30 PM close)
+Last 6 regimes: 14-Dec BULL, 15-Dec BULL, 16-Dec BULL, 17-Dec BULL, 18-Dec BULL, 21-Dec NO T
+
+== A. ENTRY TODAY? == no (next entry is the day after the next weekly expiry)
+
+== B. OPEN POSITIONS: EXIT CHECK ==
+No positions recorded.
+
+Notes: the rules were backtested with settlement-price fills, not live fills; paper trade and compare. Not financial advice.
